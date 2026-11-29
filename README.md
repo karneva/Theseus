@@ -17,8 +17,7 @@
   <a href="#features">주요 기능</a> ·
   <a href="#getting-started">시작하기</a> ·
   <a href="./docs/operations/self-hosting.md">셀프호스팅 가이드</a> ·
-  <a href="./docs/vscode-extension.md">VS Code 익스텐션</a> ·
-  <a href="#contributing">기여하기</a>
+  <a href="./docs/vscode-extension.md">VS Code 익스텐션</a>
 </p>
 
 ---
@@ -37,9 +36,6 @@
 - [알려진 제한](#known-limitations)
 - [팀](#team)
 - [프로젝트 성과](#achievements)
-- [추가 정보](#additional-info)
-- [기여](#contributing)
-- [라이선스](#license)
 
 ---
 
@@ -566,29 +562,6 @@ Theseus/
 - Docker Sandbox로 생성 코드를 격리된 환경에서 검증한 뒤 활성화
 - SSH 기반 Remote Workspace로 외부 서버 운영 업무 자동화 가능성 확보
 - 프로젝트 기간에는 Jenkins·Docker Compose·Nginx 기반 배포 자동화, 이후 서버 한 대 셀프호스팅으로 재구성
-
----
-
-<a id="additional-info"></a>
-
-## 📌 추가 정보
-- 15기 실습코치 김선교 - @kimsk3568_gmail
-
----
-
-<a id="contributing"></a>
-
-## 🤝 기여
-
-기능 개선, 버그 수정, 문서 보완에 참여할 수 있습니다. 브랜치·커밋·PR 규칙과 로컬 검증 명령은 [CONTRIBUTING.md](./CONTRIBUTING.md)를 따르고, PR은 `dev`로 보냅니다. 보안 취약점은 공개 이슈로 올리지 말고 [SECURITY.md](./SECURITY.md)의 비공개 제보 절차를 따라 주세요.
-
----
-
-<a id="license"></a>
-
-## 📄 라이선스
-
-현재 저장소에는 별도의 라이선스 문서가 등록되어 있지 않습니다. 배포 라이선스는 라이선스 문서 등록 후 안내합니다.
 
 ---
 
